@@ -7,12 +7,12 @@
   "avatar_path": null,
   "links": [
     {
-      "label": "GitHub",
-      "url": "https://github.com"
+      "url": "https://github.com",
+      "label": "GitHub"
     },
     {
-      "label": "邮箱",
-      "url": "mailto:hello@example.com"
+      "url": "mailto:hello@example.com",
+      "label": "邮箱"
     }
   ],
   "updated_at": "2026-09-18T17:39:15.562094+08:00"
